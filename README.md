@@ -26,6 +26,7 @@ Copy a folder from `skills/` into your agent's skills directory (for Claude: upl
 | [prd-writer](skills/prd-writer/SKILL.md) | Draft a PRD from a rough idea or notes |
 | [user-research-synthesis](skills/user-research-synthesis/SKILL.md) | Turn interviews and feedback into themes, quotes and opportunities |
 | [prioritization](skills/prioritization/SKILL.md) | Rank a backlog with RICE, ICE, MoSCoW, Kano or value vs. effort |
+| [roadmap-builder](skills/roadmap-builder/SKILL.md) | Turn goals and a backlog into a Now/Next/Later, quarterly or theme-based roadmap |
 | [stakeholder-update](skills/stakeholder-update/SKILL.md) | Write a concise status update with progress, risks and asks |
 | [experiment-design](skills/experiment-design/SKILL.md) | Plan an A/B test with hypothesis, metrics, sample size and decision rules |
 | [jira-ticket-writer](skills/jira-ticket-writer/SKILL.md) | Write clean Jira tickets with action items, testable acceptance criteria and measurables |
