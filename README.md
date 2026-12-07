@@ -24,6 +24,7 @@ Copy a folder from `skills/` into your agent's skills directory (for Claude: upl
 | Skill | Description |
 |-------|-------------|
 | [prd-writer](skills/prd-writer/SKILL.md) | Draft a PRD from a rough idea or notes |
+| [prfaq-writer](skills/prfaq-writer/SKILL.md) | Write an Amazon-style working-backwards press release and FAQ for a new idea |
 | [user-research-synthesis](skills/user-research-synthesis/SKILL.md) | Turn interviews and feedback into themes, quotes and opportunities |
 | [prioritization](skills/prioritization/SKILL.md) | Rank a backlog with RICE, ICE, MoSCoW, Kano or value vs. effort |
 | [roadmap-builder](skills/roadmap-builder/SKILL.md) | Turn goals and a backlog into a Now/Next/Later, quarterly or theme-based roadmap |
