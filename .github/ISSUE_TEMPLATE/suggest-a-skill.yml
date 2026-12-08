@@ -1,0 +1,40 @@
+name: Suggest a skill
+description: Propose a new skill for a product management task.
+title: "Skill: "
+labels: ["skill request"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for the idea. A good request describes a real PM task and what a great result looks like.
+  - type: input
+    id: task
+    attributes:
+      label: PM task
+      description: The job the skill would do, in one line.
+      placeholder: e.g. Turn a quarter's metrics into a business review deck outline
+    validations:
+      required: true
+  - type: textarea
+    id: when
+    attributes:
+      label: When would you use it?
+      description: The situations or requests that should trigger it.
+    validations:
+      required: true
+  - type: textarea
+    id: inputs
+    attributes:
+      label: Inputs
+      description: What you would give it (notes, data, documents, links).
+  - type: textarea
+    id: output
+    attributes:
+      label: Expected output
+      description: What a great result looks like. An example or template helps most.
+    validations:
+      required: true
+  - type: textarea
+    id: frameworks
+    attributes:
+      label: Frameworks or references
+      description: Methods it should follow, if any (e.g. RICE, Jobs to Be Done, working backwards).

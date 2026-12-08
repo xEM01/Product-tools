@@ -1,0 +1,32 @@
+name: Report a problem
+description: A skill gave a wrong, weak or confusing result, or a file is broken.
+title: "Problem: "
+labels: ["bug"]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill
+      description: The skill's folder name, or "repository" for a problem with the repo itself.
+      placeholder: e.g. roadmap-builder
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you asked, and what the skill produced. Remove anything confidential.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and model
+      description: Where you ran the skill.
+      placeholder: e.g. Claude Code, claude.ai, Claude API
