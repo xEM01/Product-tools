@@ -1,19 +1,73 @@
 #!/usr/bin/env python3
-"""Check every skill has SKILL.md with name matching its folder and a description."""
-import re, sys, pathlib
-root = pathlib.Path(__file__).resolve().parent.parent / "skills"
-errors = []
-for d in sorted(p for p in root.iterdir() if p.is_dir() and not p.name.startswith("_")):
-    f = d / "SKILL.md"
-    if not f.exists():
-        errors.append(f"{d.name}: missing SKILL.md"); continue
-    m = re.match(r"---\n(.*?)\n---", f.read_text(), re.S)
+"""Check every skill folder and its listing in the README.
+
+For each folder in skills/ (folders starting with "_" are skipped):
+- SKILL.md exists and starts with frontmatter
+- name matches the folder, is kebab-case and at most 64 characters
+- description is present and at most 1024 characters
+- the skill has a row in the README skills table
+
+Also flags README rows that point to a skill folder that does not exist.
+"""
+import pathlib
+import re
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+SKILLS = ROOT / "skills"
+README = ROOT / "README.md"
+
+NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
+MAX_NAME = 64
+MAX_DESCRIPTION = 1024
+README_LINK_RE = re.compile(r"\(skills/([^/)]+)/SKILL\.md\)")
+
+
+def frontmatter(text):
+    m = re.match(r"---\n(.*?)\n---", text, re.S)
     if not m:
-        errors.append(f"{d.name}: missing frontmatter"); continue
-    fm = dict(l.split(":", 1) for l in m.group(1).splitlines() if ":" in l)
-    if fm.get("name", "").strip() != d.name:
-        errors.append(f"{d.name}: name must match folder")
-    if not fm.get("description", "").strip():
-        errors.append(f"{d.name}: missing description")
-print("\n".join(errors) or "OK")
-sys.exit(1 if errors else 0)
+        return None
+    return {k.strip(): v.strip() for k, v in
+            (line.split(":", 1) for line in m.group(1).splitlines() if ":" in line)}
+
+
+def main():
+    errors = []
+    skills = sorted(p.name for p in SKILLS.iterdir()
+                    if p.is_dir() and not p.name.startswith("_"))
+
+    for name in skills:
+        f = SKILLS / name / "SKILL.md"
+        if not f.exists():
+            errors.append(f"{name}: missing SKILL.md")
+            continue
+        fm = frontmatter(f.read_text())
+        if fm is None:
+            errors.append(f"{name}: missing frontmatter")
+            continue
+        if fm.get("name", "") != name:
+            errors.append(f"{name}: name must match folder")
+        if not NAME_RE.match(name):
+            errors.append(f"{name}: folder name must be kebab-case (a-z, 0-9, hyphens)")
+        if len(name) > MAX_NAME:
+            errors.append(f"{name}: name is {len(name)} characters, max {MAX_NAME}")
+        description = fm.get("description", "")
+        if not description:
+            errors.append(f"{name}: missing description")
+        elif len(description) > MAX_DESCRIPTION:
+            errors.append(f"{name}: description is {len(description)} characters, "
+                          f"max {MAX_DESCRIPTION}")
+
+    listed = set(README_LINK_RE.findall(README.read_text()))
+    for name in skills:
+        if name not in listed:
+            errors.append(f"{name}: not listed in the README skills table")
+    for name in sorted(listed - set(skills)):
+        errors.append(f"README: lists {name}, but skills/{name}/ does not exist")
+
+    print("\n".join(errors) or f"OK: {len(skills)} skills")
+    return 1 if errors else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
