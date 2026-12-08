@@ -35,7 +35,7 @@ Copy a folder from `skills/` into your agent's skills directory (for Claude: upl
 
 ## Contributing
 
-This repo is public, but only the owner has write access. Suggestions are welcome via issues; pull requests from forks may be reviewed at the owner's discretion. See [docs/authoring-skills.md](docs/authoring-skills.md).
+This repo is public, but only the owner has write access. Suggestions are welcome via issues: use [Suggest a skill](https://github.com/xEM01/Product-tools/issues/new?template=suggest-a-skill.yml) or [Report a problem](https://github.com/xEM01/Product-tools/issues/new?template=report-a-problem.yml). Pull requests from forks may be reviewed at the owner's discretion. See [CONTRIBUTING.md](CONTRIBUTING.md) and [docs/authoring-skills.md](docs/authoring-skills.md).
 
 ## License
 
