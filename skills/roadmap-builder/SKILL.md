@@ -70,3 +70,6 @@ For a visual, offer a Mermaid `gantt` chart for quarterly roadmaps or a three-co
 - [ ] Hard dates and dependencies are visible
 - [ ] "Not on the roadmap" is included
 - [ ] The format and detail fit the audience; nothing internal in a customer-facing version
+
+## Example
+See [a worked example](../../examples/acme-invoicing/02-roadmap.md) for a fictional invoicing app, with the input and the finished output.

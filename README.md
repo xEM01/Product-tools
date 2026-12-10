@@ -12,6 +12,7 @@ skills/
     scripts/        # optional: helper scripts
     assets/         # optional: templates, examples
   _template/        # copy this to start a new skill
+examples/           # worked examples: a skill's input and its finished output
 docs/               # contributing and authoring guides
 ```
 
@@ -33,6 +34,10 @@ Copy a folder from `skills/` into your agent's skills directory (for Claude: upl
 | [experiment-design](skills/experiment-design/SKILL.md) | Plan an A/B test with hypothesis, metrics, sample size and decision rules |
 | [jira-ticket-writer](skills/jira-ticket-writer/SKILL.md) | Write clean Jira tickets with action items, testable acceptance criteria and measurables |
 | [confluence-to-project-plan](skills/confluence-to-project-plan/SKILL.md) | Turn a long Confluence page into a phased project plan and an importable Jira backlog |
+
+## Examples
+
+[Acme Invoicing](examples/acme-invoicing/README.md) takes one fictional product through three skills in a row: [prioritization](examples/acme-invoicing/01-prioritization.md) → [roadmap](examples/acme-invoicing/02-roadmap.md) → [OKRs](examples/acme-invoicing/03-okrs.md).
 
 ## Contributing
 

@@ -74,3 +74,6 @@ For a review, add a table before the rewritten OKRs:
 - [ ] Initiatives are listed separately from key results
 - [ ] Committed vs. aspirational is stated, with what counts as success
 - [ ] No invented numbers: estimates are marked as estimates
+
+## Example
+See [a worked example](../../examples/acme-invoicing/03-okrs.md) for a fictional invoicing app, with the input and the finished output.
