@@ -12,7 +12,7 @@ Turn a strategy, a set of priorities, or a rough draft into OKRs that describe t
 - "Review these OKRs", "are these good key results?"
 - After a roadmap or strategy is agreed, to define how success will be measured
 
-Choose key results from the metrics the team can actually move (input metrics that drive the North Star), and use `roadmap-builder` to plan the initiatives that will move them.
+Choose key results from the metrics the team can actually move (input metrics from `metrics-tree`), and use `roadmap-builder` to plan the initiatives that will move them.
 
 ## Inputs
 - **Strategy or priorities** for the period (required): company goals, product strategy, or the problems to solve

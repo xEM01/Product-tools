@@ -30,6 +30,7 @@ Copy a folder from `skills/` into your agent's skills directory (for Claude: upl
 | [prioritization](skills/prioritization/SKILL.md) | Rank a backlog with RICE, ICE, MoSCoW, Kano or value vs. effort |
 | [roadmap-builder](skills/roadmap-builder/SKILL.md) | Turn goals and a backlog into a Now/Next/Later, quarterly or theme-based roadmap |
 | [okr-writer](skills/okr-writer/SKILL.md) | Write or review OKRs with outcome-based, measurable key results |
+| [metrics-tree](skills/metrics-tree/SKILL.md) | Choose a North Star metric and break it into input metrics and guardrails |
 | [stakeholder-update](skills/stakeholder-update/SKILL.md) | Write a concise status update with progress, risks and asks |
 | [experiment-design](skills/experiment-design/SKILL.md) | Plan an A/B test with hypothesis, metrics, sample size and decision rules |
 | [jira-ticket-writer](skills/jira-ticket-writer/SKILL.md) | Write clean Jira tickets with action items, testable acceptance criteria and measurables |
