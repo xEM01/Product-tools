@@ -1,7 +1,8 @@
 # Worked example: Acme Invoicing
 
-One fictional product taken through three skills, each step using the output of the one before:
+One fictional product taken through four skills, each step using the output of the one before:
 
+0. [Metrics tree](00-metrics-tree.md): choose a North Star metric and find the inputs to work on → the goal for the quarter
 1. [Prioritization](01-prioritization.md): rank the backlog against one goal → a scored list and a cut line
 2. [Roadmap](02-roadmap.md): turn the ranked backlog into a Now / Next / Later roadmap
 3. [OKRs](03-okrs.md): set the quarter's objectives and key results, including a review of a weak first draft

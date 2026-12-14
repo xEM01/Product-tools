@@ -78,3 +78,6 @@ Formula: <North Star = input × input × input, or a sum>
 - [ ] Every input that could be gamed has a guardrail with a limit
 - [ ] Every metric has a definition and a data source; missing baselines are marked TBD
 - [ ] No tasks or launches in the tree: only measures
+
+## Example
+See [a worked example](../../examples/acme-invoicing/00-metrics-tree.md) for a fictional invoicing app, with the input and the finished output.

@@ -1,6 +1,6 @@
 # 1. Prioritization: Acme Invoicing Q1 backlog
 
-Skill: [prioritization](../../skills/prioritization/SKILL.md) · Scenario: [Acme Invoicing](README.md) (fictional)
+Skill: [prioritization](../../skills/prioritization/SKILL.md) · Scenario: [Acme Invoicing](README.md) (fictional) · Previous step: [metrics tree](00-metrics-tree.md)
 
 ## Input
 
