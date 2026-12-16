@@ -33,6 +33,7 @@ Copy a folder from `skills/` into your agent's skills directory (for Claude: upl
 | [metrics-tree](skills/metrics-tree/SKILL.md) | Choose a North Star metric and break it into input metrics and guardrails |
 | [stakeholder-update](skills/stakeholder-update/SKILL.md) | Write a concise status update with progress, risks and asks |
 | [experiment-design](skills/experiment-design/SKILL.md) | Plan an A/B test with hypothesis, metrics, sample size and decision rules |
+| [ai-feature-eval-plan](skills/ai-feature-eval-plan/SKILL.md) | Plan how to judge an LLM feature: test set, scoring, launch bars per rollout stage and monitoring |
 | [jira-ticket-writer](skills/jira-ticket-writer/SKILL.md) | Write clean Jira tickets with action items, testable acceptance criteria and measurables |
 | [confluence-to-project-plan](skills/confluence-to-project-plan/SKILL.md) | Turn a long Confluence page into a phased project plan and an importable Jira backlog |
 
