@@ -7,6 +7,10 @@ One fictional product taken through four skills, each step using the output of t
 2. [Roadmap](02-roadmap.md): turn the ranked backlog into a Now / Next / Later roadmap
 3. [OKRs](03-okrs.md): set the quarter's objectives and key results, including a review of a weak first draft
 
+Looking ahead to Q2:
+
+4. [AI eval plan](04-ai-eval-plan.md): decide how to test and launch AI-written payment reminders, and what "good enough to send" means
+
 Each file shows the **input** given to the skill and the **output** it should produce.
 
 ## The scenario

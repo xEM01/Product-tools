@@ -39,7 +39,7 @@ Copy a folder from `skills/` into your agent's skills directory (for Claude: upl
 
 ## Examples
 
-[Acme Invoicing](examples/acme-invoicing/README.md) takes one fictional product through four skills in a row: [metrics tree](examples/acme-invoicing/00-metrics-tree.md) → [prioritization](examples/acme-invoicing/01-prioritization.md) → [roadmap](examples/acme-invoicing/02-roadmap.md) → [OKRs](examples/acme-invoicing/03-okrs.md).
+[Acme Invoicing](examples/acme-invoicing/README.md) takes one fictional product through four skills in a row: [metrics tree](examples/acme-invoicing/00-metrics-tree.md) → [prioritization](examples/acme-invoicing/01-prioritization.md) → [roadmap](examples/acme-invoicing/02-roadmap.md) → [OKRs](examples/acme-invoicing/03-okrs.md), then plans how to test and launch an AI feature for it: [AI eval plan](examples/acme-invoicing/04-ai-eval-plan.md).
 
 ## Contributing
 
