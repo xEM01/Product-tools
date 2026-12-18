@@ -1,6 +1,21 @@
 # Product Tools
 
-A public collection of agent skills for Product Managers: PRDs, roadmaps, prioritization, user research synthesis, stakeholder updates, and more.
+A public collection of agent skills for Product Managers: PRDs, roadmaps, prioritization, OKRs, metrics, AI feature evals, stakeholder updates, and more.
+
+## Start here
+
+New here? Read the [Acme Invoicing example](examples/acme-invoicing/README.md) to see what the skills produce, then pick the row that matches what you're doing:
+
+| I'm… | Use, in order |
+|---|---|
+| Choosing what to measure | [metrics-tree](skills/metrics-tree/SKILL.md) → [okr-writer](skills/okr-writer/SKILL.md) |
+| Planning a quarter | [prioritization](skills/prioritization/SKILL.md) → [roadmap-builder](skills/roadmap-builder/SKILL.md) → [okr-writer](skills/okr-writer/SKILL.md) |
+| Pitching a new idea | [user-research-synthesis](skills/user-research-synthesis/SKILL.md) → [prfaq-writer](skills/prfaq-writer/SKILL.md) |
+| Specifying a feature | [prd-writer](skills/prd-writer/SKILL.md) → [jira-ticket-writer](skills/jira-ticket-writer/SKILL.md) |
+| Turning a long doc into a plan | [confluence-to-project-plan](skills/confluence-to-project-plan/SKILL.md) |
+| Testing a change with users | [experiment-design](skills/experiment-design/SKILL.md) |
+| Shipping an AI or LLM feature | [ai-feature-eval-plan](skills/ai-feature-eval-plan/SKILL.md) → [experiment-design](skills/experiment-design/SKILL.md) |
+| Reporting progress | [stakeholder-update](skills/stakeholder-update/SKILL.md) |
 
 ## Structure
 
