@@ -1,0 +1,24 @@
+# Changelog
+
+All notable changes to Product Tools are listed here. Versions follow [Semantic Versioning](https://semver.org/): a new skill is a minor version, a fix to an existing skill is a patch.
+
+## [0.1.0] - 2026-12-21
+
+First release: 12 skills, a worked example and repository checks.
+
+### Skills
+- **Strategy and goals:** [metrics-tree](skills/metrics-tree/SKILL.md), [okr-writer](skills/okr-writer/SKILL.md), [roadmap-builder](skills/roadmap-builder/SKILL.md), [prfaq-writer](skills/prfaq-writer/SKILL.md)
+- **Discovery and decisions:** [user-research-synthesis](skills/user-research-synthesis/SKILL.md), [prioritization](skills/prioritization/SKILL.md), [experiment-design](skills/experiment-design/SKILL.md)
+- **AI products:** [ai-feature-eval-plan](skills/ai-feature-eval-plan/SKILL.md)
+- **Specs and delivery:** [prd-writer](skills/prd-writer/SKILL.md), [jira-ticket-writer](skills/jira-ticket-writer/SKILL.md), [confluence-to-project-plan](skills/confluence-to-project-plan/SKILL.md)
+- **Communication:** [stakeholder-update](skills/stakeholder-update/SKILL.md)
+
+### Examples
+- [Acme Invoicing](examples/acme-invoicing/README.md): one fictional product taken from a metrics tree to prioritization, a roadmap and OKRs, plus an eval plan for an AI feature.
+
+### Repository
+- "Start here" guide in the README that matches common PM situations to skills.
+- `scripts/validate.py`, run in CI on every push and pull request, checks each skill's name and description and that the README lists every skill.
+- Issue forms for suggesting a skill and reporting a problem, and a [contributing guide](CONTRIBUTING.md).
+
+[0.1.0]: https://github.com/xEM01/Product-tools/releases/tag/v0.1.0
