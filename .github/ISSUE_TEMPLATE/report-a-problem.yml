@@ -11,6 +11,12 @@ body:
       placeholder: e.g. roadmap-builder
     validations:
       required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The release you copied the skill from (see CHANGELOG.md), or "main" if you copied it from the latest code.
+      placeholder: e.g. v0.1.0
   - type: textarea
     id: what-happened
     attributes:

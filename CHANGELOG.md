@@ -6,6 +6,7 @@ All notable changes to Product Tools are listed here. Versions follow [Semantic 
 
 ### Changed
 - Every skill ends with a "Next step" section linking to the skill that usually follows, so the skills can be used as one workflow.
+- The "Report a problem" issue form asks which version of the skill was used.
 
 ## [0.1.0] - 2026-12-21
 
