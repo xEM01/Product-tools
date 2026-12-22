@@ -20,3 +20,6 @@ Describe the expected deliverable.
 
 ## Quality checklist
 - [ ] ...
+
+## Next step
+- When to move on, and which skill to use next: [skill-name](../skill-name/SKILL.md)

@@ -85,3 +85,7 @@ Source: <doc title/link> · Prepared: <date> · Assumptions: <sprint length, tea
 - [ ] Dates are real only if backed by a start date and capacity; otherwise they're relative
 - [ ] Doc gaps and contradictions are surfaced, not silently resolved
 - [ ] Tickets are created in Jira only after the user confirms
+
+## Next step
+- Write clean tickets for the first phase: [jira-ticket-writer](../jira-ticket-writer/SKILL.md)
+- Report progress against the plan: [stakeholder-update](../stakeholder-update/SKILL.md)

@@ -49,3 +49,7 @@ Sources: <n> interviews / <n> tickets · Segments: … · Date range: …
 - [ ] Theme names are insights, not topics
 - [ ] No invented data, percentages, or quotes
 - [ ] Gaps in who was studied are stated
+
+## Next step
+- Pitch a solution to the top opportunity: [prfaq-writer](../prfaq-writer/SKILL.md)
+- Rank the opportunities you found: [prioritization](../prioritization/SKILL.md)

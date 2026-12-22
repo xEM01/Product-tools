@@ -54,3 +54,7 @@ Keep it to what's needed. A small feature can be one page. Don't pad sections; w
 - [ ] Requirements describe behavior, not implementation, and each has a priority
 - [ ] Each P0 is truly a launch blocker
 - [ ] Assumptions you made are listed as open questions, not hidden as facts
+
+## Next step
+- Break the spec into tickets: [jira-ticket-writer](../jira-ticket-writer/SKILL.md)
+- If the feature uses an LLM or agent, plan how to judge its quality: [ai-feature-eval-plan](../ai-feature-eval-plan/SKILL.md)

@@ -55,3 +55,6 @@ Owner / start date / readout date: …
 - [ ] Decision rules are written before launch, including the flat-result case
 - [ ] Guardrails are defined
 - [ ] The plan says whether the test is feasible at the given traffic
+
+## Next step
+- Share the result and the decision: [stakeholder-update](../stakeholder-update/SKILL.md)

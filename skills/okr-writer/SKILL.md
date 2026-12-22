@@ -75,5 +75,8 @@ For a review, add a table before the rewritten OKRs:
 - [ ] Committed vs. aspirational is stated, with what counts as success
 - [ ] No invented numbers: estimates are marked as estimates
 
+## Next step
+- Report progress against the key results: [stakeholder-update](../stakeholder-update/SKILL.md)
+
 ## Example
 See [a worked example](../../examples/acme-invoicing/03-okrs.md) for a fictional invoicing app, with the input and the finished output.

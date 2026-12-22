@@ -71,5 +71,9 @@ For a visual, offer a Mermaid `gantt` chart for quarterly roadmaps or a three-co
 - [ ] "Not on the roadmap" is included
 - [ ] The format and detail fit the audience; nothing internal in a customer-facing version
 
+## Next step
+- Set measurable goals for the first horizon: [okr-writer](../okr-writer/SKILL.md)
+- Share the roadmap and its asks: [stakeholder-update](../stakeholder-update/SKILL.md)
+
 ## Example
 See [a worked example](../../examples/acme-invoicing/02-roadmap.md) for a fictional invoicing app, with the input and the finished output.

@@ -79,5 +79,8 @@ Formula: <North Star = input × input × input, or a sum>
 - [ ] Every metric has a definition and a data source; missing baselines are marked TBD
 - [ ] No tasks or launches in the tree: only measures
 
+## Next step
+- Turn the input metrics into goals for the quarter: [okr-writer](../okr-writer/SKILL.md)
+
 ## Example
 See [a worked example](../../examples/acme-invoicing/00-metrics-tree.md) for a fictional invoicing app, with the input and the finished output.

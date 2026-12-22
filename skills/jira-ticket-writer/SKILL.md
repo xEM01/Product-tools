@@ -98,3 +98,6 @@ When asked for several tickets, also offer a CSV for Jira's importer with the co
 - [ ] At least one measurable has a number and a way to measure it
 - [ ] Out of scope is stated
 - [ ] Assumptions are marked, not presented as facts
+
+## Next step
+- Report delivery progress: [stakeholder-update](../stakeholder-update/SKILL.md)

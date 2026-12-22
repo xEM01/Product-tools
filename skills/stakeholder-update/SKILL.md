@@ -55,3 +55,6 @@ For Slack, keep it to the TL;DR plus bullets. For email, add a clear subject lin
 - [ ] Status matches the content (no 🟢 alongside a major unmitigated risk)
 - [ ] Every ask has an owner and a date
 - [ ] Readable in under 60 seconds
+
+## Next step
+- If the update raises a decision about what to do next, rank the options: [prioritization](../prioritization/SKILL.md)

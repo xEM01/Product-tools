@@ -78,3 +78,6 @@ Status: Draft · Author: <name> · Date: <date>
 - [ ] The internal FAQ includes the uncomfortable questions: risks, cost, why not do nothing
 - [ ] Claims are tagged as evidence or assumption, and the riskiest assumptions have a test
 - [ ] The document ends with a clear ask
+
+## Next step
+- Once the idea is approved, specify how to build it: [prd-writer](../prd-writer/SKILL.md)

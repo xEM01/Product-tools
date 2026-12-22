@@ -56,5 +56,8 @@ Calculate scores with code or careful arithmetic and show the formula, so result
 - [ ] Overrides are separate from scores, not hidden in them
 - [ ] The most influential uncertain inputs are named
 
+## Next step
+- Sequence the ranked items over time: [roadmap-builder](../roadmap-builder/SKILL.md)
+
 ## Example
 See [a worked example](../../examples/acme-invoicing/01-prioritization.md) for a fictional invoicing app, with the input and the finished output.

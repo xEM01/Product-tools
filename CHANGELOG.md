@@ -2,6 +2,11 @@
 
 All notable changes to Product Tools are listed here. Versions follow [Semantic Versioning](https://semver.org/): a new skill is a minor version, a fix to an existing skill is a patch.
 
+## [Unreleased]
+
+### Changed
+- Every skill ends with a "Next step" section linking to the skill that usually follows, so the skills can be used as one workflow.
+
 ## [0.1.0] - 2026-12-21
 
 First release: 12 skills, a worked example and repository checks.
