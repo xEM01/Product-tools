@@ -4,6 +4,9 @@ All notable changes to Product Tools are listed here. Versions follow [Semantic 
 
 ## [Unreleased]
 
+### Fixed
+- The 0.1.0 link at the bottom of this changelog pointed to a release page that doesn't exist. It now opens the repository as it was at the 0.1.0 commit.
+
 ### Changed
 - Every skill ends with a "Next step" section linking to the skill that usually follows, so the skills can be used as one workflow.
 - The "Report a problem" issue form asks which version of the skill was used.
@@ -28,4 +31,4 @@ First release: 12 skills, a worked example and repository checks.
 - `scripts/validate.py`, run in CI on every push and pull request, checks each skill's name and description and that the README lists every skill.
 - Issue forms for suggesting a skill and reporting a problem, and a [contributing guide](CONTRIBUTING.md).
 
-[0.1.0]: https://github.com/xEM01/Product-tools/releases/tag/v0.1.0
+[0.1.0]: https://github.com/xEM01/Product-tools/tree/04fcc43c08fd8f7ef5a4f283c393e7054e726dac
