@@ -10,6 +10,7 @@ All notable changes to Product Tools are listed here. Versions follow [Semantic 
 ### Changed
 - Every skill ends with a "Next step" section linking to the skill that usually follows, so the skills can be used as one workflow.
 - The "Report a problem" issue form asks which version of the skill was used.
+- Pull requests start from a template with a checklist: validation, README listings, changelog entry, no invented or confidential data.
 - `scripts/validate.py` also checks every relative link in the Markdown files, so a renamed or deleted file can't leave broken links behind.
 
 ## [0.1.0] - 2026-12-21

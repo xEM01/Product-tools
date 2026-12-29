@@ -16,6 +16,8 @@ Pull requests from forks are welcome but reviewed at the owner's discretion. To 
 3. Run `python scripts/validate.py` and make sure it prints `OK`. CI runs the same check.
 4. Keep one skill or one fix per pull request.
 
+When you open a pull request, its description starts from a checklist covering these steps.
+
 ## What makes a good skill
 
 - **One job, done well.** A skill that writes a PR/FAQ is better than one that "helps with product strategy".
