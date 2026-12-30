@@ -81,3 +81,6 @@ Status: Draft · Author: <name> · Date: <date>
 
 ## Next step
 - Once the idea is approved, specify how to build it: [prd-writer](../prd-writer/SKILL.md)
+
+## Example
+See [a worked example](../../examples/acme-invoicing/04-prfaq.md): a PR/FAQ for AI-written payment reminders in a fictional invoicing app.

@@ -1,6 +1,6 @@
-# 4. AI eval plan: AI-written payment reminders
+# 5. AI eval plan: AI-written payment reminders
 
-Skill: [ai-feature-eval-plan](../../skills/ai-feature-eval-plan/SKILL.md) · Scenario: [Acme Invoicing](README.md) (fictional) · Builds on: automatic payment reminders from the [roadmap](02-roadmap.md)
+Skill: [ai-feature-eval-plan](../../skills/ai-feature-eval-plan/SKILL.md) · Scenario: [Acme Invoicing](README.md) (fictional) · Previous step: [PR/FAQ](04-prfaq.md) · Builds on: automatic payment reminders from the [roadmap](02-roadmap.md)
 
 ## Input
 

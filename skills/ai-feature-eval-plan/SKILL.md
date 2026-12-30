@@ -91,4 +91,4 @@ Product goal: <metric, current → target>
 - Once offline quality meets the bar, A/B test the feature with users: [experiment-design](../experiment-design/SKILL.md)
 
 ## Example
-See [a worked example](../../examples/acme-invoicing/04-ai-eval-plan.md): an eval plan for AI-written payment reminders in a fictional invoicing app.
+See [a worked example](../../examples/acme-invoicing/05-ai-eval-plan.md): an eval plan for AI-written payment reminders in a fictional invoicing app.

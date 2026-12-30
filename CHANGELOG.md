@@ -4,6 +4,9 @@ All notable changes to Product Tools are listed here. Versions follow [Semantic 
 
 ## [Unreleased]
 
+### Added
+- A PR/FAQ step in the Acme Invoicing example, pitching AI-written payment reminders. The AI eval plan is now step 5.
+
 ### Fixed
 - The 0.1.0 link at the bottom of this changelog pointed to a release page that doesn't exist. It now opens the repository as it was at the 0.1.0 commit.
 

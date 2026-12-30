@@ -9,7 +9,8 @@ One fictional product taken through four skills, each step using the output of t
 
 Looking ahead to Q2:
 
-4. [AI eval plan](04-ai-eval-plan.md): decide how to test and launch AI-written payment reminders, and what "good enough to send" means
+4. [PR/FAQ](04-prfaq.md): pitch AI-written payment reminders to leadership, and name the assumptions that could sink the idea
+5. [AI eval plan](05-ai-eval-plan.md): decide how to test and launch those reminders, and what "good enough to send" means
 
 Each file shows the **input** given to the skill and the **output** it should produce.
 
